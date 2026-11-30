@@ -70,7 +70,7 @@ modules:
       - install -Dm755 -t /app/bin/ run.sh
 
       # Install app datas
-      - install -Dm644 dev.aunetx.deezer.appdata.xml /app/share/metainfo/dev.aunetx.deezer.metainfo.xml
+      - install -Dm644 dev.aunetx.deezer.appdata.xml -t /app/share/metainfo/
       - install -Dm644 /app/main/resources/dev.aunetx.deezer.svg /app/share/icons/hicolor/scalable/apps/dev.aunetx.deezer.svg
       - install -Dm644 /app/main/resources/dev.aunetx.deezer.desktop /app/share/applications/dev.aunetx.deezer.desktop
       - patch-electron-desktop-filename /app/main/resources/app.asar
